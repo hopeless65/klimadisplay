@@ -37,7 +37,7 @@ Im Terminal in das entpackte Projektverzeichnis wechseln und diese Befehle ausf�
 ```bash
 git init -b main
 git add .
-git commit -m "Initial commit: Klimadisplay 1.1.0"
+git commit -m "Initial commit: Klimadisplay 1.1.1"
 git remote add origin https://github.com/hopeless65/klimadisplay.git
 git push -u origin main
 ```
@@ -81,11 +81,11 @@ custom_components/
 
 Wichtig: `custom_components` darf nicht versehentlich in einem zusätzlichen Unterordner liegen. HACS erwartet die Integration unter `ROOT/custom_components/klimadisplay/`.
 
-## 5. Optional: Version 1.1.0 als GitHub Release veröffentlichen
+## 5. Optional: Version 1.1.1 als GitHub Release veröffentlichen
 
 1. Im GitHub-Repository **Releases → Draft a new release** öffnen.
-2. Als Tag `v1.1.0` erstellen.
-3. Als Titel `Klimadisplay 1.1.0` eintragen.
+2. Als Tag `v1.1.1` erstellen.
+3. Als Titel `Klimadisplay 1.1.1` eintragen.
 4. Die Änderungen aus `CHANGELOG.md` in die Beschreibung übernehmen.
 5. Release veröffentlichen.
 

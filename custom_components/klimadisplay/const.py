@@ -8,7 +8,7 @@ DOMAIN: Final = "klimadisplay"
 PLATFORMS: Final = [Platform.SENSOR]
 URL_BASE: Final = "/klimadisplay"
 CARD_FILENAME: Final = "klimadisplay-card.js"
-VERSION: Final = "1.1.0"
+VERSION: Final = "1.1.1"
 
 CONF_INDOOR_TEMPERATURE: Final = "indoor_temperature"
 CONF_OUTDOOR_TEMPERATURE: Final = "outdoor_temperature"

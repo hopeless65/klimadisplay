@@ -2,7 +2,7 @@
 
 Eine eigene Home-Assistant-Integration mit konfigurierbarer Lovelace-Karte für eine animierte Innen-/Außentemperatur- und Wetteranzeige.
 
-**Aktuelle Version:** `1.1.0`  
+**Aktuelle Version:** `1.1.1`  
 **Domain:** `klimadisplay`  
 **Karten-Typ:** `custom:klimadisplay-card`
 
