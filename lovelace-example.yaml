@@ -1,0 +1,8 @@
+title: Klimadisplay
+views:
+  - title: Klimadisplay
+    path: klimadisplay
+    icon: mdi:thermometer
+    type: panel
+    cards:
+      - type: custom:klimadisplay-card
