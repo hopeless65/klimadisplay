@@ -200,4 +200,6 @@ Die Aktion `homeassistant.reload_config_entry` setzt Administratorrechte voraus.
 
 ## Lizenz
 
-Für dieses Repository ist derzeit bewusst keine Lizenzdatei festgelegt. Vor einer öffentlichen Weitergabe sollte der Repository-Betreiber eine passende Lizenz auswählen und eine entsprechende `LICENSE`-Datei ergänzen.
+Dieses Projekt steht unter der **MIT-Lizenz**. Du darfst die Software verwenden, kopieren, verändern, zusammenführen, veröffentlichen, verbreiten, unterlizenzieren und verkaufen, sofern der Copyright- und Lizenzhinweis in allen Kopien oder wesentlichen Teilen enthalten bleibt. Die Software wird ohne Gewährleistung bereitgestellt. Den vollständigen Lizenztext findest du in der Datei [`LICENSE`](LICENSE).
+
+Copyright (c) 2026 hopeless65.
