@@ -1,0 +1,45 @@
+{
+  "title": "Climate display",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Climate display",
+        "description": "Select the sensors and entities used by the display and weather animation.",
+        "data": {
+          "indoor_temperature": "Indoor temperature",
+          "outdoor_temperature": "Outdoor temperature",
+          "co2": "CO₂ sensor",
+          "weather": "Weather condition",
+          "rain": "Rain gauge",
+          "wind": "Wind sensor",
+          "cloud_coverage": "Cloud coverage",
+          "moon_phase": "Moon phase",
+          "sun": "Sun position",
+          "reconnect_delay": "Wait time after connection loss (seconds)",
+          "reload_integration": "Reload the Klimadisplay config entry after the wait time (otherwise only refresh data)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Select entities",
+        "description": "Select the sensors and entities used by the display and weather animation.",
+        "data": {
+          "indoor_temperature": "Indoor temperature",
+          "outdoor_temperature": "Outdoor temperature",
+          "co2": "CO₂ sensor",
+          "weather": "Weather condition",
+          "rain": "Rain gauge",
+          "wind": "Wind sensor",
+          "cloud_coverage": "Cloud coverage",
+          "moon_phase": "Moon phase",
+          "sun": "Sun position",
+          "reconnect_delay": "Wait time after connection loss (seconds)",
+          "reload_integration": "Reload the Klimadisplay config entry after the wait time (otherwise only refresh data)"
+        }
+      }
+    }
+  }
+}
