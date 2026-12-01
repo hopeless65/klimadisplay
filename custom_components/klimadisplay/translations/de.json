@@ -1,0 +1,45 @@
+{
+  "title": "Klimadisplay",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Klimadisplay",
+        "description": "Wähle die Sensoren für Anzeige und Wetteranimation sowie das Verhalten bei einem Verbindungsverlust aus.",
+        "data": {
+          "indoor_temperature": "Innentemperatur",
+          "outdoor_temperature": "Außentemperatur",
+          "co2": "CO₂-Sensor",
+          "weather": "Wetterzustand",
+          "rain": "Regenmesser",
+          "wind": "Windsensor",
+          "cloud_coverage": "Bewölkungsgrad",
+          "moon_phase": "Mondphase",
+          "sun": "Sonnenstand",
+          "reconnect_delay": "Wartezeit bei Verbindungsverlust (Sekunden)",
+          "reload_integration": "Nach Ablauf der Wartezeit den Klimadisplay-Konfigurationseintrag neu laden (sonst nur Daten aktualisieren)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Entitäten auswählen",
+        "description": "Wähle die Sensoren für Anzeige und Wetteranimation sowie das Verhalten bei einem Verbindungsverlust aus.",
+        "data": {
+          "indoor_temperature": "Innentemperatur",
+          "outdoor_temperature": "Außentemperatur",
+          "co2": "CO₂-Sensor",
+          "weather": "Wetterzustand",
+          "rain": "Regenmesser",
+          "wind": "Windsensor",
+          "cloud_coverage": "Bewölkungsgrad",
+          "moon_phase": "Mondphase",
+          "sun": "Sonnenstand",
+          "reconnect_delay": "Wartezeit bei Verbindungsverlust (Sekunden)",
+          "reload_integration": "Nach Ablauf der Wartezeit den Klimadisplay-Konfigurationseintrag neu laden (sonst nur Daten aktualisieren)"
+        }
+      }
+    }
+  }
+}
